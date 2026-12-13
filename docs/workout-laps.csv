@@ -1,4 +1,22 @@
 activity_id,activity_name,kind,sequence,id,name,lap_index,split,start_index,end_index,start_date,start_date_local,distance,moving_time,elapsed_time,total_elevation_gain,elevation_difference,average_speed,max_speed,average_heartrate,max_heartrate,average_cadence,average_watts,max_watts,device_watts,pace_zone,average_grade_adjusted_speed,moving_pace_s_per_km,elapsed_pace_s_per_km,nonmoving_time_s
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,laps,1,76040073861,Lap 0,0,0,0,353,2026-12-12T13:04:36Z,2026-12-12T13:04:36Z,1000.0,352,352,10.8,,2.84,3.4,138.6,153.0,77.1,384.1,,True,1,,352.0,352.0,0
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,laps,2,76040073862,Lap 1,1,1,354,685,2026-12-12T13:10:30Z,2026-12-12T13:10:30Z,1000.0,329,374,0.6,,3.04,3.56,142.3,157.0,78.2,376.2,,True,1,,329.0,374.0,45
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,laps,3,76040073863,Lap 2,2,2,686,1008,2026-12-12T13:16:44Z,2026-12-12T13:16:44Z,1000.0,323,323,7.2,,3.1,3.84,142.0,148.0,77.4,375.4,,True,1,,323.0,323.0,0
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,laps,4,76040073864,Lap 3,3,3,1009,1333,2026-12-12T13:22:07Z,2026-12-12T13:22:07Z,1000.0,325,325,18.8,,3.08,3.84,155.8,176.0,77.4,396.5,,True,1,,325.0,325.0,0
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,laps,5,76040073865,Lap 4,4,4,1334,1660,2026-12-12T13:27:32Z,2026-12-12T13:27:32Z,1000.0,327,340,2.4,,3.06,3.62,147.9,156.0,77.4,373.1,,True,1,,327.0,340.0,13
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,laps,6,76040073866,Lap 5,5,5,1661,1997,2026-12-12T13:33:12Z,2026-12-12T13:33:12Z,1000.0,336,379,1.8,,2.98,3.56,139.1,146.0,76.9,360.6,,True,1,,336.0,379.0,43
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,laps,7,76040073867,Lap 6,6,6,1998,1999,2026-12-12T13:39:31Z,2026-12-12T13:39:31Z,4.7,3,3,0.0,,1.57,1.44,141.0,142.0,56.0,160.0,,True,1,,638.298,638.298,0
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,splits_metric,1,,,,1,,,,,1001.7,352,352,,9.2,2.85,,138.6253687315634,,,,,,1,2.94,351.403,351.403,0
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,splits_metric,2,,,,2,,,,,1000.6,329,374,,2.0,3.04,,142.25076452599387,,,,,,1,3.08,328.803,373.776,45
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,splits_metric,3,,,,3,,,,,999.0,323,323,,-9.2,3.09,,142.0,,,,,,1,3.09,323.323,323.323,0
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,splits_metric,4,,,,4,,,,,1001.2,325,325,,7.6,3.08,,155.71604938271605,,,,,,2,3.26,324.61,324.61,0
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,splits_metric,5,,,,5,,,,,998.3,326,340,,-1.8,3.06,,147.8957055214724,,,,,,1,3.08,326.555,340.579,14
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,splits_metric,6,,,,6,,,,,999.8,336,379,,-5.6,2.98,,139.16071428571428,,,,,,1,2.97,336.067,379.076,43
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,splits_metric,7,,,,7,,,,,4.1,3,3,,0.0,1.37,,141.66666666666666,,,,,,1,1.27,731.707,731.707,0
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,splits_standard,1,,,,1,,,,,1612.5,554,588,,10.6,2.91,,140.33024118738405,,,,,,1,2.99,343.566,364.651,34
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,splits_standard,2,,,,2,,,,,1607.2,520,531,,-8.6,3.09,,142.05384615384617,,,,,,1,3.09,323.544,330.388,11
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,splits_standard,3,,,,3,,,,,1610.0,525,539,,5.8,3.07,,153.67175572519085,,,,,,1,3.18,326.087,334.783,14
+21319823032,First run after Valencia. 18 weeks to Manchester Marathon 🏃,splits_standard,4,,,,4,,,,,1175.0,395,438,,-5.6,2.97,,139.73417721518987,,,,,,1,2.97,336.17,372.766,43
 21248308733,A very wet Valencia Marathon.,laps,1,75787787282,Lap 0,0,0,0,285,2026-12-06T07:35:50Z,2026-12-06T08:35:50Z,1000.0,284,284,3.2,,3.52,3.98,154.9,164.0,79.5,500.1,,True,2,,284.0,284.0,0
 21248308733,A very wet Valencia Marathon.,laps,2,75787787283,Lap 1,1,1,286,565,2026-12-06T07:40:36Z,2026-12-06T08:40:36Z,1000.0,280,280,0.0,,3.57,3.92,161.3,165.0,80.0,496.1,,True,2,,280.0,280.0,0
 21248308733,A very wet Valencia Marathon.,laps,3,75787787284,Lap 2,2,2,566,840,2026-12-06T07:45:16Z,2026-12-06T08:45:16Z,1000.0,275,275,0.0,,3.64,4.06,162.8,168.0,80.3,507.1,,True,2,,275.0,275.0,0
